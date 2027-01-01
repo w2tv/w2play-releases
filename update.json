@@ -1,1 +1,1 @@
-{"versionCode": 25, "versionName": "0.25", "file": "W2Play-25.apk", "sha256": "35aad3fa961d0d6fcf3c0f2dda205ed909b3f84548de2328c3a15424f45da957", "notes": "Corrige o travamento do reforço de volume. Escudos dos times tentam carregar de novo quando a internet falha."}
+{"versionCode": 26, "versionName": "0.26", "file": "W2Play-26.apk", "sha256": "fe3e1ba41f076e32eb0f1869736d8c2e140d18839a6536bcd0fc5f3d48b1d74f", "notes": "Retira o reforço de volume. Escudos dos times funcionam em redes que não encontravam o site deles."}
